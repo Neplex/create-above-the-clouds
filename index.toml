@@ -79,6 +79,10 @@ file = "config/railways-server.toml"
 hash = "0f1cb8c0fe398f0e08279341cc1440d30d59d506537b23fb98e0b6c73988b227"
 
 [[files]]
+file = "config/reliable_replacer/nether_water_to_lava.json"
+hash = "30cf7f7964ec81f185fa8ddb03a0da7a8a4dad02868187511c4c6e8a92307871"
+
+[[files]]
 file = "config/sable_beyond/neoforge-compatibility.json"
 hash = "8ce429774e6a251cee3bf70a1177d8dd077ce21c2a9678e2e44e2b9a4201a6cc"
 
@@ -93,6 +97,10 @@ hash = "b395a031f9ef61c70b3e8bd26e450daeea792b5e5dcb70464f907ab3c9c89f01"
 [[files]]
 file = "config/ssrd-common.toml"
 hash = "26a2bfafa301e28964c382ddad1d1830ee0f85a0481cf40c3254a9fbf73a4cce"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "60039d6daee44b57e7649f9ba9e7ad7351fd22eb00ee9c864cd2131416f3a228"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -999,6 +1007,10 @@ file = "kubejs/data/railways/railways_liquid_fuel/plantoil.json"
 hash = "f5d2c5f6fd7b34e238367b9490c6354e333469c4b86e52b400bb00712f3b433e"
 
 [[files]]
+file = "kubejs/data/streamsreflowing/tags/worldgen/biome/stream_biomes.json"
+hash = "d24b6908f4e19070005506ca0ed368831bba61b84cec8da7a5219d6938658c36"
+
+[[files]]
 file = "kubejs/pack.mcmeta"
 hash = "d02d3ae50393147864d2936fdb906dba2bd232e471c7b8af45a648f4796b146a"
 
@@ -1846,6 +1858,11 @@ hash = "8690379014fbba53059759936c7deb4d62aabc7a2006da3d45929dc582b119b7"
 metafile = true
 
 [[files]]
+file = "mods/reliable-replacer.pw.toml"
+hash = "a2a1a38f636e4d1a856411a0dcdba8a62dd983c2b724c2667c26a428f4a968c8"
+metafile = true
+
+[[files]]
 file = "mods/rhino.pw.toml"
 hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
@@ -1968,6 +1985,11 @@ metafile = true
 [[files]]
 file = "mods/stone-zone.pw.toml"
 hash = "92363483e4e1c76454eca8a7d6ac84103295676211e0d1100a949551e72d1003"
+metafile = true
+
+[[files]]
+file = "mods/streams-reflowing.pw.toml"
+hash = "2d411b12c4877129c1b17963fb7b106c0311d87719b4dff8e5639e947f0454f5"
 metafile = true
 
 [[files]]
