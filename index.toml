@@ -1059,6 +1059,10 @@ file = "kubejs/server_scripts/minecraft.js"
 hash = "e43ff33cec574deb7dc66c2cc661f8b338bff38ebb0727048277fa1911e214df"
 
 [[files]]
+file = "kubejs/server_scripts/nether_fluid_tick_patch.js"
+hash = "b91053b8559ee78c671fd2e865fa459845d9711594c0ec194bef65024c520045"
+
+[[files]]
 file = "kubejs/server_scripts/nomad.js"
 hash = "dcf2a49b48d47cbb5aba496e7400e9ecc0c4e8c62c4c024ef0402b3b5ba12fb6"
 
