@@ -1,6 +1,7 @@
 name = "Supplementaries"
 filename = "supplementaries-1.21.1-4.0.2-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/rWq0ko29/supplementaries-1.21.1-4.0.2-neoforge.jar"
