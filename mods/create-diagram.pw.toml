@@ -1,6 +1,7 @@
 name = "Create: Diagram"
 filename = "creatediagram-0.1.0.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/TBGyFoyW/versions/BFT5Z1JC/creatediagram-0.1.0.jar"
