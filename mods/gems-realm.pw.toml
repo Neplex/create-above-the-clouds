@@ -1,6 +1,7 @@
 name = "Every Compat (Gems Realm)"
 filename = "gemsrealm-1.21-2.11.5-neoforge.jar"
 side = "both"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/v259p1An/versions/iMuPtOS2/gemsrealm-1.21-2.11.5-neoforge.jar"

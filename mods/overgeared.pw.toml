@@ -1,13 +1,13 @@
 name = "Overgeared"
-filename = "overgeared-neoforge-1.21.1-1.7.1.1.jar"
+filename = "overgeared-neoforge-1.21.1-1.7.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SQL3X2Ky/versions/brT7zT1p/overgeared-neoforge-1.21.1-1.7.1.1.jar"
+url = "https://cdn.modrinth.com/data/SQL3X2Ky/versions/P01cmzwT/overgeared-neoforge-1.21.1-1.7.2.1.jar"
 hash-format = "sha512"
-hash = "f34555a1c2dbe01abf3dddf238f6de53915d61d9f559976b03e13e251a4466e435e460856935359cc45e1567f1224cb7254240e602933f40ae8b6a87bd3d93f5"
+hash = "abc4dee832ceb154af19572e4ec30ce9883bd6e16dd7ce4a0b461fdf4474666a16be009f28597d259ea87813caedbb3e3960d71719a03ba54c059580e0435601"
 
 [update]
 [update.modrinth]
 mod-id = "SQL3X2Ky"
-version = "brT7zT1p"
+version = "P01cmzwT"
