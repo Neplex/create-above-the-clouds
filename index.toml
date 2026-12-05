@@ -441,6 +441,9 @@ file = "kubejs/data/kubejs/worldgen/biome/scorched_surface/glowstone_field.json"
 file = "kubejs/data/kubejs/worldgen/biome/scorched_surface/lava_lakes.json"
 
 [[files]]
+file = "kubejs/data/kubejs/worldgen/biome/scorched_surface/molten_caves.json"
+
+[[files]]
 file = "kubejs/data/kubejs/worldgen/biome/scorched_surface/obsidian_barrens.json"
 
 [[files]]
@@ -478,6 +481,9 @@ file = "kubejs/data/kubejs/worldgen/configured_feature/volcano_magma.json"
 
 [[files]]
 file = "kubejs/data/kubejs/worldgen/configured_feature/volcano_vent.json"
+
+[[files]]
+file = "kubejs/data/kubejs/worldgen/density_function/scorched_surface/caves.json"
 
 [[files]]
 file = "kubejs/data/kubejs/worldgen/density_function/scorched_surface/surface.json"

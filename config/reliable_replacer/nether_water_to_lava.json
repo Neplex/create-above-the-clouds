@@ -1,8 +1,26 @@
 [
   {
+    "inputs": [
+      "#minecraft:slabs",
+      "#minecraft:stairs",
+      "#minecraft:fences",
+      "minecraft:pointed_dripstone",
+      "minecraft:kelp",
+      "minecraft:seagrass",
+      "minecraft:glow_lichen",
+      "minecraft:vine"
+    ],
+    "state_properties": {
+      "waterlogged": "true"
+    },
+    "output": "minecraft:lava",
+    "dimension": "minecraft:the_nether",
+    "keep_properties": true
+  },
+  {
     "inputs": ["minecraft:water"],
     "output": "minecraft:lava",
-    "keep_states": "true",
-    "dimension": "minecraft:the_nether"
+    "dimension": "minecraft:the_nether",
+    "keep_properties": true
   }
 ]

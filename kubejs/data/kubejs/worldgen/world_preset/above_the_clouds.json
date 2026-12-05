@@ -97,7 +97,7 @@
                 "continentalness": 0.0,
                 "erosion": 0.0,
                 "weirdness": 0.0,
-                "depth": 0.0,
+                "depth": 0.5,
                 "offset": 0.0
               }
             },
@@ -121,7 +121,7 @@
                 "continentalness": 0.0,
                 "erosion": 0.0,
                 "weirdness": 0.0,
-                "depth": 0.0,
+                "depth": 0.5,
                 "offset": 0.0
               }
             },
@@ -145,19 +145,19 @@
                 "continentalness": 0.0,
                 "erosion": 0.0,
                 "weirdness": 0.0,
-                "depth": 0.0,
+                "depth": 0.5,
                 "offset": 0.0
               }
             },
             {
               "biome": "kubejs:scorched_surface/obsidian_barrens",
               "parameters": {
-                "temperature": -1.0,
+                "temperature": -1.5,
                 "humidity": [1, 2],
                 "continentalness": 0.0,
                 "erosion": 0.0,
                 "weirdness": 0.0,
-                "depth": 0.0,
+                "depth": 0.5,
                 "offset": 0.0
               }
             },
@@ -169,7 +169,55 @@
                 "continentalness": 0.0,
                 "erosion": 0.0,
                 "weirdness": 0.0,
-                "depth": 0.0,
+                "depth": 0.5,
+                "offset": 0.0
+              }
+            },
+            {
+              "biome": "kubejs:scorched_surface/molten_caves",
+              "parameters": {
+                "temperature": [0.5, 1],
+                "humidity": [-0.5, 0.5],
+                "continentalness": [-0.11, 1],
+                "erosion": [-0.375, 1],
+                "weirdness": [-1, 1],
+                "depth": -1,
+                "offset": 0.0
+              }
+            },
+            {
+              "biome": "minecraft:dripstone_caves",
+              "parameters": {
+                "temperature": [-1, 0.5],
+                "humidity": [-0.5, 0.5],
+                "continentalness": [-0.11, 1],
+                "erosion": [-0.375, 1],
+                "weirdness": [-1, 1],
+                "depth": -1,
+                "offset": 0.0
+              }
+            },
+            {
+              "biome": "minecraft:deep_dark",
+              "parameters": {
+                "temperature": [-1, 1],
+                "humidity": [-1, 1],
+                "continentalness": [0.8, 1],
+                "erosion": [-1, -0.375],
+                "weirdness": [-1, -0.16],
+                "depth": -1,
+                "offset": 0.0
+              }
+            },
+            {
+              "biome": "quark:glimmering_weald",
+              "parameters": {
+                "temperature": [-1, -0.5],
+                "humidity": [0.7, 1],
+                "continentalness": [-1.05, -0.455],
+                "erosion": [-1, -0.225],
+                "weirdness": [-1, 1],
+                "depth": -1,
                 "offset": 0.0
               }
             }
