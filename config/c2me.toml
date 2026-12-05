@@ -19,7 +19,7 @@ version = 3
 defaultGlobalExecutorParallelismExpression = "default"
 # ================================================================
 # (Default: 7) Configures the parallelism of global executor
-globalExecutorParallelism = 3
+globalExecutorParallelism = "default"
 # ================================================================
 # (Default: LOW) Sets the thread priority preset for worker threads
 # 
@@ -50,7 +50,7 @@ globalExecutorParallelism = 3
 # 
 # Please preserve quotes so the config don't break
 # 
-threadPoolPriorityPreset = "LOWER"
+threadPoolPriorityPreset = "default"
 
 [fixes]
 	# ================================================================
