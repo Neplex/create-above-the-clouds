@@ -78,6 +78,9 @@ file = "config/ssrd-common.toml"
 file = "config/streamsreflowing.properties"
 
 [[files]]
+file = "config/structure_generation_improver.json"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 
 [[files]]
@@ -1545,6 +1548,10 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/structure-generation-improver-sgi-foundations.pw.toml"
 metafile = true
 
 [[files]]
